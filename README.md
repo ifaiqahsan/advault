@@ -21,7 +21,8 @@ advault/
     ├── seed.js                 demo data (npm run seed)
     ├── config/db.js
     ├── models/                 User, Creator, Tier, Booking, Notification
-    ├── routes/                 auth, creators, tiers, availability, bookings, track
+    ├── routes/                 auth, creators, tiers, availability, bookings, track (URL + middleware only)
+    ├── controllers/            the request handlers each route calls
     ├── middleware/             auth.js (JWT + roles), upload.js (multer), errorHandler.js
     ├── utils/                  email.js (Nodemailer), stripe.js
     └── uploads/                ad images saved here and served at /uploads
